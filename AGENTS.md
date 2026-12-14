@@ -1,7 +1,7 @@
-# CLAUDE.md
+# AGENTS.md
 
 `v2/` is a standalone 3D rebuild (three.js + Preact) with its own map in
-`v2/CLAUDE.md`; no code is shared, and everything below is about the
+`v2/AGENTS.md`; no code is shared, and everything below is about the
 original at the repo root.
 
 vroom is a mobile-first pixel-art arcade racing game (a PWA, deployed

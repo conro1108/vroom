@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 VROOM v2 is a mobile-first 3D arcade racer: chase camera, low-poly sunny-Sega look,
 one thumb (hold to go, drag to steer, flick down to drift and steer within it, slide
