@@ -3,7 +3,7 @@
 A cute pixel-art racing game for your thumb. Drag sideways to steer, hold to
 go, drift the corners, beat your best lap.
 
-**Play it: [vroom-cyan-ten.vercel.app](https://vroom.connorrowe.dev)** —
+**Play it: [vroom.connorrowe.dev](https://vroom.connorrowe.dev)** —
 one thumb, best on a phone.
 
 | | | |
